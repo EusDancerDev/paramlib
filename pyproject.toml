@@ -1,11 +1,12 @@
 [build-system]
-requires = ["setuptools>=68.0", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "paramlib"
 version = "3.6.1"
-license = {file = "LICENSE"}
+license = "MIT"
+license-files = ["LICENSE"]
 description = "A Python library for managing configuration parameters and constants, centralizing access to application-wide settings and global constants"
 keywords = ["configuration", "parameters", "constants", "settings", "global variables"]
 readme = {file = "README.md", content-type = "text/markdown"}
