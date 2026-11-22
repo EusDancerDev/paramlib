@@ -4,6 +4,37 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [3.6.1] - 2026-11-22
+
+### Changed (3.6.1)
+
+#### **Installation** (changing; 3.6.1)
+
+- **Install docs:** document a normal `pip install` of the local checkout. The instructions no longer use an editable install.
+- **Version:** release **3.6.1** recorded in **`pyproject.toml`**, **`paramlib/__init__.py`**, and **`recipe/meta.yaml`**.
+
+---
+
+## [3.6.0] - 2026-11-22
+
+### Added (3.6.0)
+
+#### **Introspection** (adding; 3.6.0)
+
+- **`introspection_utils`:** add the standard-library helpers (`get_type_str`, `get_caller_args`, `get_func_name`, and the related argument and memory helpers) so packages below **filewise** can use them without importing **filewise**.
+
+#### **Constants** (adding; 3.6.0)
+
+- **`BASIC_OBJECT_TYPES`:** alias of **`STORAGE_ENTITY_TYPES`** (`["file", "directory"]`) in **`global_parameters`**.
+
+### Changed (3.6.0)
+
+#### **Packaging** (changing; 3.6.0)
+
+- **Version:** release **3.6.0** recorded in **`pyproject.toml`**, **`paramlib/__init__.py`**, and **`recipe/meta.yaml`**.
+
+---
+
 ## [3.5.0] - 2026-04-03
 
 ### Changed (3.5.0)

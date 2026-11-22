@@ -71,11 +71,11 @@ pip install paramlib
 
 ```bash
 # Install with development dependencies (includes latest Git versions)
-pip install -e .[dev]
+pip install .[dev]
 
 # Alternative: Use requirements-dev.txt for explicit Git dependencies
 pip install -r requirements-dev.txt
-pip install -e .
+pip install .
 ```
 
 **Benefits of the new approach:**
@@ -95,11 +95,11 @@ pip install -e .
 2. **For developers**: Make sure you've installed the development dependencies:
 
    ```bash
-   pip install -e .[dev]
+   pip install .[dev]
    ```
 
 3. **Common issues**:
-   - **Missing dependencies**: For regular users, all dependencies are included. For developers, use `pip install -e .[dev]`
+   - **Missing dependencies**: For regular users, all dependencies are included. For developers, use `pip install .[dev]`
    - **Python version**: Ensure you're using Python 3.10 or higher
    - **Pure Python library**: No external system dependencies required
 
@@ -120,7 +120,7 @@ try:
 except ImportError as e:
     print(f"❌ Import error: {e}")
     print("💡 For regular users: pip install paramlib")
-    print("💡 For developers: pip install -e .[dev]")
+    print("💡 For developers: pip install .[dev]")
 ```
 
 ## Usage
@@ -455,7 +455,7 @@ Contributions are welcome! Please feel free to submit a Pull Request for:
 ```bash
 git clone https://github.com/yourusername/paramlib.git
 cd paramlib
-pip install -e .
+pip install .
 ```
 
 ## License

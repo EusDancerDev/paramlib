@@ -118,6 +118,7 @@ SET_OPERATIONS = [
 # Operative Systems
 FILESYSTEM_CONTEXT_MODULES = ["os", "Path", "shutil", "subprocess"]  # 'Path' from 'pathlib' module
 STORAGE_ENTITY_TYPES = ["file", "directory"]
+BASIC_OBJECT_TYPES = STORAGE_ENTITY_TYPES
 
 # Regular expressions
 PASSWORD_REGEX_PATTERN = r"^(?=.{8,})(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[_\W]).+$"
