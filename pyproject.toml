@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "paramlib"
-version = "3.6.1"
+version = "3.6.2"
 license = "MIT"
 license-files = ["LICENSE"]
 description = "A Python library for managing configuration parameters and constants, centralizing access to application-wide settings and global constants"
