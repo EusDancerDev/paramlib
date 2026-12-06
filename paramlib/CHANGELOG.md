@@ -15,6 +15,11 @@ All notable changes to this project will be documented in this file.
 - **`recipe/post-link.sh`:** the script is executable.
 - **Version:** release **3.6.2** recorded in **`pyproject.toml`**, **`paramlib/__init__.py`**, and **`recipe/meta.yaml`**.
 
+#### **Conda build 1** (changing; 3.6.2)
+
+- **`recipe/meta.yaml`:** build number **1**. **`pip`** is no longer a run dependency. **`more_itertools`** was not a library dependency, so it is not a conda run dependency either.
+- **`recipe/post-link.sh`:** removed.
+
 ---
 
 ## [3.6.1] - 2026-11-22

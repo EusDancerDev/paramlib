@@ -10,6 +10,7 @@ source:
 
 build:
   noarch: python
+  number: 1
   script: "{{ PYTHON }} -m pip install . --no-deps --ignore-installed -vv"
 
 requirements:
@@ -20,10 +21,8 @@ requirements:
     - wheel
   run:
     - python >=3.10
-    - pip
     - numpy >=2.2.3
     - pandas >=2.2.3
-    # Add other dependencies as needed
 
 test:
   imports:
