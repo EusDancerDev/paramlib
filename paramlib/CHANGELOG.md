@@ -4,6 +4,20 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [3.6.3] - 2026-12-13
+
+### Changed (3.6.3)
+
+#### **Documentation** (changing; 3.6.3)
+
+- **`README.md`:** state release **3.6.3**. The file did not previously name the package version.
+
+#### **Release** (changing; 3.6.3)
+
+- **Version:** release **3.6.3** recorded in **`pyproject.toml`**, **`paramlib/__init__.py`**, **`recipe/meta.yaml`**, and **`README.md`**. The conda build number is **0**.
+
+---
+
 ## [3.6.2] - 2026-12-02
 
 ### Changed (3.6.2)

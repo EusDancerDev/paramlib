@@ -435,6 +435,12 @@ def process_climate_files(directory_path):
 - **Memory**: Minimal (constants are loaded on import)
 - **Performance**: Instant access to all parameters
 
+## Version
+
+Current version: **3.6.3**
+
+For detailed changelog, see [CHANGELOG.md](CHANGELOG.md).
+
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request for:
